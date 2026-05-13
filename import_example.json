@@ -1,0 +1,30 @@
+{
+    "supplier": {
+        "name": "Alpine CLT Solutions"
+    },
+    "layups": [
+        {
+            "name": "Residential Wall Assembly",
+            "layers": [
+                {
+                    "layer_order": 1,
+                    "thickness": 30,
+                    "width": 1200,
+                    "angle": 0
+                },
+                {
+                    "layer_order": 2,
+                    "thickness": 20,
+                    "width": 1200,
+                    "angle": 90
+                },
+                {
+                    "layer_order": 3,
+                    "thickness": 30,
+                    "width": 1200,
+                    "angle": 0
+                }
+            ]
+        }
+    ]
+}

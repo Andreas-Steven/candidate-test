@@ -1,0 +1,19 @@
+{
+    "supplier": {
+        "id": 1,
+        "name": "PT Jui Shin Indonesia (Semen Garuda)"
+    },
+    "layups": [
+        {
+            "name": "Garuda Tile 50x50",
+            "layers": [
+                {
+                    "layer_order": 100,
+                    "thickness": 30,
+                    "width": 1500,
+                    "angle": 75
+                }
+            ]
+        }
+    ]
+}
